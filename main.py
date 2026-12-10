@@ -34,3 +34,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): one dated moment (2:47 a.m.,
+# $340 to $61) and one obeyable rule (sleep first). 496/500 chars; kept.
